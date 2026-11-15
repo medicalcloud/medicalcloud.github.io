@@ -27,6 +27,7 @@ title: トップ
 | 脾胃論 | 金の李杲（東垣）の著。明の仁寿堂刊本。全105単位。日本語訳のみ | [ページ](https://medicalcloud.github.io/hiiron/) | [GitHub](https://github.com/medicalcloud/hiiron) |
 | 内外傷弁惑論 | 金の李杲（東垣）の著。脾胃論の前著。明の仁寿堂刊本。全73単位。日本語訳のみ | [ページ](https://medicalcloud.github.io/naigaishobenwakuron/) | [GitHub](https://github.com/medicalcloud/naigaishobenwakuron) |
 | 本草綱目 | 明の李時珍の著。中醫笈成本の全文と、生薬652見出しの気味・主治の訳 | [ページ](https://medicalcloud.github.io/honzokomoku/) | [GitHub](https://github.com/medicalcloud/honzokomoku) |
+| 温熱論・湿熱病篇 | 清の葉天士「温熱論」（20章）と薛生白「湿熱病篇」（46条）。王孟英『溫熱經緯』（中醫笈成本）による。章虚谷の注・王孟英の按語付き。日本語訳のみ | [ページ](https://medicalcloud.github.io/onnetsuron/) | [GitHub](https://github.com/medicalcloud/onnetsuron) |
 
 ## 二十四史の医療の記事
 
