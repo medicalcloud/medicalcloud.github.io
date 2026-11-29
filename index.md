@@ -28,6 +28,13 @@ title: トップ
 | 内外傷弁惑論 | 金の李杲（東垣）の著。脾胃論の前著。明の仁寿堂刊本。全73単位。日本語訳のみ | [ページ](https://medicalcloud.github.io/naigaishobenwakuron/) | [GitHub](https://github.com/medicalcloud/naigaishobenwakuron) |
 | 本草綱目 | 明の李時珍の著。中醫笈成本の全文と、生薬652見出しの気味・主治の訳 | [ページ](https://medicalcloud.github.io/honzokomoku/) | [GitHub](https://github.com/medicalcloud/honzokomoku) |
 | 温熱論・湿熱病篇 | 清の葉天士「温熱論」（20章）と薛生白「湿熱病篇」（46条）。王孟英『溫熱經緯』（中醫笈成本）による。章虚谷の注・王孟英の按語付き。日本語訳のみ | [ページ](https://medicalcloud.github.io/onnetsuron/) | [GitHub](https://github.com/medicalcloud/onnetsuron) |
+| 温疫論 | 明の呉有性の著。舊鈔本（中醫笈成）。全102単位。秋吉質『温疫論私評』の評・細注と、別本の偶齋の注付き。日本語訳のみ | [ページ](https://medicalcloud.github.io/onekiron/) | [GitHub](https://github.com/medicalcloud/onekiron) |
+| 類聚方 | 吉益東洞の著。明和元年初版（神戸大学附属図書館所蔵本）。本文201方・不試方18方。日本語訳のみ | [ページ](https://medicalcloud.github.io/ruishuhou/) | [GitHub](https://github.com/medicalcloud/ruishuhou) |
+| 本草衍義 | 宋の寇宗奭の著。中醫笈成本。全512単位。日本語訳のみ | [ページ](https://medicalcloud.github.io/honzoengi/) | [GitHub](https://github.com/medicalcloud/honzoengi) |
+| 黄帝素問宣明論方 | 金の劉完素（河間）の著。中醫笈成本。全445単位。日本語訳のみ | [ページ](https://medicalcloud.github.io/senmeironho/) | [GitHub](https://github.com/medicalcloud/senmeironho) |
+| 厳氏済生方 | 宋の厳用和の著。中醫笈成本。全692単位。日本語訳のみ | [ページ](https://medicalcloud.github.io/genshisaiseiho/) | [GitHub](https://github.com/medicalcloud/genshisaiseiho) |
+| 蘭室秘蔵 | 金の李杲（東垣）の著。中醫笈成本。全307単位。日本語訳のみ | [ページ](https://medicalcloud.github.io/ranshitsuhizo/) | [GitHub](https://github.com/medicalcloud/ranshitsuhizo) |
+| 内科摘要 | 明の薛己（立斎）の著。中醫笈成本。全344単位。日本語訳のみ | [ページ](https://medicalcloud.github.io/naikatekiyo/) | [GitHub](https://github.com/medicalcloud/naikatekiyo) |
 
 ## 二十四史の医療の記事
 
